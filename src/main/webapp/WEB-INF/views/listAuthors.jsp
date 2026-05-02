@@ -4,6 +4,7 @@
 <html>
 <head>
     <title>Authors List</title>
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
 
